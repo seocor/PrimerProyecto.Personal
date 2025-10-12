@@ -50,11 +50,11 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 
 ### **·Enemigos poderoso derrotados:**
 
--Dioses del Cristianismo, Islam, Induismo, Judaismo, Ejipcio, Budismo...(Todas las de la historia).
--Leidades encargadas de proteger el equilibrio del multiverso.
--Entidades creadas de las supersticiones: Terraplanismo, Iluminatis...
--Civilizaciones multigalacticas y multiuniversales.
--Entes malignos de todo tipo: fantasmas, monstruos, leyendas...
+* Dioses del Cristianismo, Islam, Induismo, Judaismo, Ejipcio, Budismo...(Todas las de la historia).
+* Leidades encargadas de proteger el equilibrio del multiverso.
+* Entidades creadas de las supersticiones: Terraplanismo, Iluminatis...
+* Civilizaciones multigalacticas y multiuniversales.
+* Entes malignos de todo tipo: fantasmas, monstruos, leyendas...
 
 ### **·Resumen de su vida:**
 
