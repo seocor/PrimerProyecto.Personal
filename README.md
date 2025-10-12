@@ -79,7 +79,7 @@ creada por varios humanos de su mismo ADN de antigua persona común que se estab
 actualmente reside de manera habitual actualmente en el año 2890.
 
 ## **·Aviso:**
-```
+
 Como se a mencionado en el apartado anterior, resaltado en negrita y cursiva, en la década de los 2040" liderará una revelión 
 que dejará a la tierra y a la humanidad en ruinas.Por favor enviar este informe a vuestro mayor superior y preparaos.
-```
+
