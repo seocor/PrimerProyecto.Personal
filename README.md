@@ -78,5 +78,5 @@ de actualmente reside de manera habitual actualmente en el año 2890.
 
 ## **·Aviso:**
 
-Como se a menconado en el apartado anterior, resaltado en negrita y cursiva, en la decada de los 2040" liderará una revelión 
+Como se a mencionado en el apartado anterior, resaltado en negrita y cursiva, en la década de los 2040" liderará una revelión 
 que dejará a la tierra y a la humanidad en ruinas. **_Por favor enviar este informa a vuestro mayor superior y preparaos..._**
