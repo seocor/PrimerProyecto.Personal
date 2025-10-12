@@ -7,7 +7,7 @@
 | ---------- | :-------: |
 | Nacimiento | 1890 D.C. |
 | Edad de nuestro presente | 1000 años |
-| Residencia habitual | Multiverso 1, Universo 6A Sector 34FW7, Estación Multiversal Alpha ==> Mando de control |
+| Residencia habitual | Multiverso 1, Universo 6A Sector 34FW7, Estación Multiversal Beta ==> Mando de control |
 | Nacionalidad | Universo 6A, Planeta Tierra nº34, |
 | Altura(en estado normal) | 1.92 m |
 | Peso(en estado normal) | 129 kg |
@@ -32,10 +32,38 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 * Teletransportación e hipervelocidad.
 * Lee todas las mentes a la vez en todos los rincones del multiverso y en parte fuera de el.
 * ...
-* 
-## **·Acciones más poderosas:**
-1.Destruir un multiverso entero solo moviendo un dedo(Año 2732).
-2.Destruir un universo entero sin moverse(Año 2798).
-3.Crear un universo entero con vida con un chasquido(Año 2698).
-4.Derrotar a todas las entidades místicas de todo tipo de religiones alrededor del multiverso(Año 1900"-2350" mas o menos).
-5.Derrotar a una civilización multiplanetaria en un minuto(Año 2218).
+  
+### **·Acciones más poderosas:**
+1. Destruir un multiverso entero solo moviendo un dedo(Año 2732).
+2. Destruir un universo entero sin moverse(Año 2798).
+3. Crear un universo entero con vida con un chasquido(Año 2698).
+4. Derrotar a todas las entidades místicas de todo tipo de religiones alrededor del multiverso(Año 1900"-2350" mas o menos).
+5. Derrotar a una civilización multigalactica en un minuto(Año 2218).
+
+### Enemigos poderoso derrotados:
+-Dioses del Cristianismo, Islam, Induismo, Judaismo, Ejipcio, Budismo...(Todas las de la historia).
+-Leidades encargadas de proteger el equilibrio del multiverso.
+-Entidades creadas de las supersticiones: Terraplanismo, Iluminatis...
+-Civilizaciones multigalacticas y multiuniversales.
+-Entes malignos de todo tipo: fantasmas, monstruos, leyendas...
+
+### **Resumen de su vida:**
+-Nació en 1890, forjó una empresa millonaria y en 1917 fué enviado a la WW1 por error donde asesinó para sobrevivir
+y donde murió, llegando al séptimo circulo del infierno donde con magia negra adquirida en vida, mató a un torturador.
+Después de absorber su poder se hizo una guarida donde permaneció largos años estudiando el infierno, su jerarquia y físicas
+hasta salir con el conocimiento necesario para matar a un vigilante de rango bajo y continuó matando ascendiendo en la escala
+del infierno hasta convertirse en la mano derecha de Satanás.A finales de los 1900"" lo mató en una pelea extraordinaria
+donde ganó y se convirtió en el soberano del infierno convirtiendolo en una fabrica de recursos y poder para el mismo acumu-
+landolo para sus siguiente paso.
+**_Tras varios años, al rededor de los 2040" lideró una batalla para apoderarse de la tierra_**, consiguiendo enfadar a Dios y li-
+brando una batalla con el que ganó y se convirtió en el ente más poderoso de todo el universo con todos los poderes augmenta-
+dos por su propia alma negra.
+Tras ello estuvo varios años practicando los poderes de un dios hasta que a finales de ese mismo siglo se embarco en un viaje
+alrededor de todo el universo y después de todo el multiverso para matar a todas las leidades existentes  y de las que no tenia
+constancia para a mediados de los 2300" conseguir su poder absoluto a lo largo de todo el multiverso y en gran parte a lo largo
+de todo el gigaverso.
+Poco después de aquello se estableció en la Estación Espacial Multiversal Alpha(después reconstruida y convietiendose en beta)
+creada por varios humanos de su mismo ADN de antigua persona común que se estaban estableciendo a lo largo del multiverso, don-
+de actualmente reside de manera habitual actualmente en el año 2890.
+
+## ·Aviso:
