@@ -1,7 +1,10 @@
 # **ÉVENER**
+
 >Este artículo es enviado desde el año 2890  para advertir a los habitantes de la Tierra el peligro que se avecina.
 >
 <img src="https://github.com/user-attachments/assets/a7598c69-72c6-406c-ac1c-334e4a7be31c" width="200" height="300">
+
+### **·Datos básicos:**
 
 | Datos | Cifras |
 | ---------- | :-------: |
@@ -13,6 +16,7 @@
 | Peso(en estado normal) | 129 kg |
 
 ### **·Descripción general:**
+
 -Es de complexión delgada, tiene un pelo en punta de un negro casi absoluto y una piel plateada.Su cara tiene 2 cuernos
 rojizos,una unizeja, 2 ojo negros de pupilas rojas y una boca de dientes largos y afilados que puede abrir de una forma sobrehumana.
 Utiliza un traje de apariencia normal, casi indestructible de color rojo con acabados y lineas negras, una camisa con el pentagrama
@@ -20,6 +24,7 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 "Solo te ataco si tu me atacas primero".
 
 ### **·Poderes importantes:**
+
 * Omnipresencia y Omnisciencia en todo el multiverso y en parte fuera de el.
 * Deformar, crear o destruir la realidad en el multiverso y en parte fuera de el, a su antojo.
 * Ver el futuro, el pasado de todo el multiverso y parte fuera de el.
@@ -34,13 +39,17 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 * ...
   
 ### **·Acciones más poderosas:**
+
 1. Destruir un multiverso entero solo moviendo un dedo(Año 2732).
 2. Destruir un universo entero sin moverse(Año 2798).
 3. Crear un universo entero con vida con un chasquido(Año 2698).
 4. Derrotar a todas las entidades místicas de todo tipo de religiones alrededor del multiverso(Año 1900"-2350" mas o menos).
 5. Derrotar a una civilización multigalactica en un minuto(Año 2218).
+     1. Lo hizo en 58 segundos.
+     2. Para entonces solo tenia una fracción de su poder.
 
 ### **·Enemigos poderoso derrotados:**
+
 -Dioses del Cristianismo, Islam, Induismo, Judaismo, Ejipcio, Budismo...(Todas las de la historia).
 -Leidades encargadas de proteger el equilibrio del multiverso.
 -Entidades creadas de las supersticiones: Terraplanismo, Iluminatis...
@@ -48,6 +57,7 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 -Entes malignos de todo tipo: fantasmas, monstruos, leyendas...
 
 ### **·Resumen de su vida:**
+
 -Nació en 1890, forjó una empresa millonaria y en 1917 fué enviado a la WW1 por error donde asesinó para sobrevivir
 y donde murió, llegando al séptimo circulo del infierno donde con magia negra adquirida en vida, mató a un torturador.
 Después de absorber su poder se hizo una guarida donde permaneció largos años estudiando el infierno, su jerarquia y físicas
@@ -67,5 +77,6 @@ creada por varios humanos de su mismo ADN de antigua persona común que se estab
 de actualmente reside de manera habitual actualmente en el año 2890.
 
 ## **·Aviso:**
+
 Como se a menconado en el apartado anterior, resaltado en negrita y cursiva, en la decada de los 2040" liderará una revelión 
 que dejará a la tierra y a la humanidad en ruinas. **_Por favor enviar este informa a vuestro mayor superior y preparaos..._**
