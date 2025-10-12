@@ -20,7 +20,7 @@
 ### **·Descripción general:**
 
 -Es de complexión delgada, tiene un pelo en punta de un negro casi absoluto y una piel plateada.Su cara tiene 2 cuernos
-rojizos,una unizeja, 2 ojo negros de pupilas rojas y una boca de dientes largos y afilados que puede abrir de una forma sobrehumana.
+rojizos,una unizeja, 2 ojo negros de pupilas rojas(Cuando se emociona demasiado brillan como fuego) y una boca de dientes largos y afilados que puede abrir de una forma sobrehumana con una lengua parecida a la de las serpientes.
 Utiliza un traje de apariencia normal, casi indestructible de color rojo con acabados y lineas negras, una camisa con el pentagrama
 dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un caracter tranquilo y feliz con una política de 
 "Solo te ataco si tu me atacas primero".
@@ -65,18 +65,18 @@ y donde murió, llegando al séptimo circulo del infierno donde con magia negra 
 Después de absorber su poder se hizo una guarida donde permaneció largos años estudiando el infierno, su jerarquia y físicas
 hasta salir con el conocimiento necesario para matar a un vigilante de rango bajo y continuó matando ascendiendo en la escala
 del infierno hasta convertirse en la mano derecha de Satanás.A finales de los 1900"" lo mató en una pelea extraordinaria
-donde ganó y se convirtió en el soberano del infierno convirtiendolo en una fabrica de recursos y poder para el mismo acumu-
-landolo para sus siguiente paso.
-**_Tras varios años, al rededor de los 2040" lideró una batalla para apoderarse de la tierra_**, consiguiendo enfadar a Dios y li-
-brando una batalla con el que ganó y se convirtió en el ente más poderoso de todo el universo con todos los poderes augmenta-
-dos por su propia alma negra.
+donde ganó y se convirtió en el soberano del infierno convirtiendolo en una fabrica de recursos y poder para el mismo acumulandolo 
+para sus siguiente paso.
+**_Tras varios años, al rededor de los 2040" lideró una batalla para apoderarse de la tierra_**, consiguiendo enfadar a Dios y librando 
+una batalla con el que ganó y se convirtió en el ente más poderoso de todo el universo con todos los poderes augmentados 
+por su propia alma negra.
 Tras ello estuvo varios años practicando los poderes de un dios hasta que a finales de ese mismo siglo se embarco en un viaje
 alrededor de todo el universo y después de todo el multiverso para matar a todas las leidades existentes  y de las que no tenia
 constancia para a mediados de los 2300" conseguir su poder absoluto a lo largo de todo el multiverso y en gran parte a lo largo
 de todo el gigaverso.
 Poco después de aquello se estableció en la Estación Espacial Multiversal Alpha(después reconstruida y convietiendose en beta)
-creada por varios humanos de su mismo ADN de antigua persona común que se estaban estableciendo a lo largo del multiverso, don-
-de actualmente reside de manera habitual actualmente en el año 2890.
+creada por varios humanos de su mismo ADN de antigua persona común que se estaban estableciendo a lo largo del multiverso, donde 
+actualmente reside de manera habitual actualmente en el año 2890.
 
 ## **·Aviso:**
 
