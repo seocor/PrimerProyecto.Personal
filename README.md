@@ -40,14 +40,14 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 4. Derrotar a todas las entidades místicas de todo tipo de religiones alrededor del multiverso(Año 1900"-2350" mas o menos).
 5. Derrotar a una civilización multigalactica en un minuto(Año 2218).
 
-### Enemigos poderoso derrotados:
+### **·Enemigos poderoso derrotados:**
 -Dioses del Cristianismo, Islam, Induismo, Judaismo, Ejipcio, Budismo...(Todas las de la historia).
 -Leidades encargadas de proteger el equilibrio del multiverso.
 -Entidades creadas de las supersticiones: Terraplanismo, Iluminatis...
 -Civilizaciones multigalacticas y multiuniversales.
 -Entes malignos de todo tipo: fantasmas, monstruos, leyendas...
 
-### **Resumen de su vida:**
+### **·Resumen de su vida:**
 -Nació en 1890, forjó una empresa millonaria y en 1917 fué enviado a la WW1 por error donde asesinó para sobrevivir
 y donde murió, llegando al séptimo circulo del infierno donde con magia negra adquirida en vida, mató a un torturador.
 Después de absorber su poder se hizo una guarida donde permaneció largos años estudiando el infierno, su jerarquia y físicas
@@ -66,4 +66,6 @@ Poco después de aquello se estableció en la Estación Espacial Multiversal Alp
 creada por varios humanos de su mismo ADN de antigua persona común que se estaban estableciendo a lo largo del multiverso, don-
 de actualmente reside de manera habitual actualmente en el año 2890.
 
-## ·Aviso:
+## **·Aviso:**
+Como se a menconado en el apartado anterior, resaltado en negrita y cursiva, en la decada de los 2040" liderará una revelión 
+que dejará a la tierra y a la humanidad en ruinas. **_Por favor enviar este informa a vuestro mayor superior y preparaos..._**
