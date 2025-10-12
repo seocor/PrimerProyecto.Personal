@@ -8,6 +8,8 @@
 
 | Datos | Cifras |
 | ---------- | :-------: |
+| Nombre completo | Évenetzer MC.Rico Fernandez |
+| Apodo | Évener |
 | Nacimiento | 1890 D.C. |
 | Edad de nuestro presente | 1000 años |
 | Residencia habitual | Multiverso 1, Universo 6A Sector 34FW7, Estación Multiversal Beta ==> Mando de control |
