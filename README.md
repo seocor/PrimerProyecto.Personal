@@ -3,6 +3,7 @@
 >Este artículo es enviado desde el año 2890  para advertir a los habitantes de la Tierra el peligro que se avecina.
 >
 <img src="https://github.com/user-attachments/assets/a7598c69-72c6-406c-ac1c-334e4a7be31c" width="200" height="300">
+<img src="https://github.com/user-attachments/assets/328e1993-1878-4b64-8960-a7f473ad9023" width="140">
 
 ### **·Datos básicos:**
 
@@ -27,20 +28,22 @@ dibujado y unos zapatos de suela dorada.Desde hace varios siglos a adoptado un c
 
 ### **·Poderes importantes:**
 
-* Omnipresencia y Omnisciencia en todo el multiverso y en parte fuera de el.
-* Deformar, crear o destruir la realidad en el multiverso y en parte fuera de el, a su antojo.
-* Ver el futuro, el pasado y el presente de todo el multiverso y parte fuera de el.
+* Omnipresencia y Omnisciencia en todo el Megaverso y en parte en el Gigaverso.
+* Deformar, crear o destruir la realidad en el Megaverso y en parte fuera de el, a su antojo.
+* Ver el futuro, el pasado y el presente de todo el Megaverso y parte fuera de el.
 * Telequinesis absoluta.
 * Deformar y trasformar su cuerpo a voluntad incluyendo nivel subatómico.
 * Ilimitadas habilidades de magia negra, vudu, brujeria y hechizeria.
 * Casi ilimitados conocimientos en combate directo e indirecto.
-* Cambiar de tamaño a voluntad(Con limites marcados de 10e-40 m  y 9x10e22 km)
+* Cambiar de tamaño a voluntad(Con limites marcados de 10e-40 m  y 9x10e28 km)
 * Volar y levitar.
 * Teletransportación e hipervelocidad.
-* Lee todas las mentes a la vez en todos los rincones del multiverso,en parte fuera de el y en todos los tiempos.
+* Lee todas las mentes a la vez en todos los rincones del Megaverso, en parte fuera de el y en todos los tiempos.
+* Control absoluto de la 1º y 2º dimensión(en camino de la 3º).
 * ...
   
 ### **·Acciones más poderosas:**
+>Esta elaborando un plan para derrotar a las criaturas de 5 dimensiones para tener control absoluto sobre la 3º y 4º dimensión.
 
 1. Destruir un multiverso entero solo moviendo un dedo(Año 2732).
 2. Destruir un universo entero sin moverse(Año 2798).
