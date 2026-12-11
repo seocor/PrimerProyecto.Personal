@@ -1,4 +1,4 @@
-# **·ÉVENER**   **DEPRECATED, documento antiguo, ya no es canon**
+# **·ÉVENER**   **DEPRECATED, documento antiguo, ya no es canon, creado entre el 5 y el 12 de Octubre de 2025**
 
 >Este artículo es enviado desde el año 2890  para advertir a los habitantes de la Tierra el peligro que se avecina.
 >
